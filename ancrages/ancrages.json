@@ -1,0 +1,52 @@
+[
+ {
+  "ancrage": "Circulation piétonne",
+  "fiche": "circulation-pietonne",
+  "type": "REX réel",
+  "titre": "Il descend de son engin et devient piéton",
+  "texte": "En juin 2020, un intérimaire de 19 ans gare sa chargeuse dans un entrepôt et rejoint l'allée centrale à pied. Une autre chargeuse le percute mortellement. Aucune barrière ni aucun marquage au sol ne séparait les piétons des engins. Seul un panneau appelait à la prudence.",
+  "retenir": "Tout conducteur redevient piéton : prévoir son trajet à pied dès la place de stationnement.",
+  "source": "Direction générale du travail, septembre 2023",
+  "url": "https://dicom-portail-travail2.cegedim.cloud/IMG/pdf/prevention_des_accidents_engins-pietons_-_le_cas_d_un_heurt_de_pieton_par_une_machine_mobile_dans_un_entrepot.pdf"
+ },
+ {
+  "ancrage": "Travail en hauteur",
+  "fiche": "chutes-de-hauteur",
+  "type": "REX réel",
+  "titre": "Un puits de lumière n'est pas un sol",
+  "texte": "En août 2021, un travailleur entretient une toiture végétalisée. Il passe à travers un puits de lumière en plexiglas et fait une chute mortelle de 5,30 m. Le matériau avait vieilli, les risques n'avaient pas été évalués et aucune protection n'était en place.",
+  "retenir": "Avant de monter, repérer chaque élément fragile et le protéger par une grille ou un garde-corps.",
+  "source": "Inspection du travail, DREETS Bourgogne-Franche-Comté",
+  "url": "https://bourgogne-franche-comte.dreets.gouv.fr/sites/bourgogne-franche-comte.dreets.gouv.fr/IMG/pdf/prevention_des_chutes_de_hauteur_-_materiau_fragile_en_toiture_le_cas_pratique_des_skydomes.pdf"
+ },
+ {
+  "ancrage": "Manutention mécanisée",
+  "fiche": "manutention-mecanisee",
+  "type": "Règle de base",
+  "titre": "Boucler la ceinture dès que le chariot roule",
+  "texte": "Un accident mortel de chariot sur deux est lié à un renversement latéral, selon l'INRS. Le cariste est le plus souvent éjecté, puis écrasé par la structure censée le protéger. Rester maintenu sur le siège évite l'éjection.",
+  "retenir": "Ceinture bouclée, fourches à environ 15 cm du sol, virages pris lentement.",
+  "source": "INRS, ED 979",
+  "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-979.pdf"
+ },
+ {
+  "ancrage": "Port des EPI",
+  "fiche": "port-des-epi",
+  "type": "REX réel",
+  "titre": "La visière était là, mais relevée",
+  "texte": "Le 1er février 2019, en Isère, un chauffeur livre de la soude à 30 %. Un raccord fuit et il tape dessus avec une clé pour le resserrer. Le produit lui jaillit au visage, visière relevée. Il est brûlé à la bouche et à l'œil droit et arrêté 15 jours. Un joint manquait sur le flexible.",
+  "retenir": "L'EPI se porte jusqu'à la fin de l'opération. En cas de fuite, on arrête le transfert avant de toucher au raccord.",
+  "source": "Base ARIA, accident n° 53362",
+  "url": "https://aria.developpement-durable.gouv.fr/?p=192675"
+ },
+ {
+  "ancrage": "Consignation maîtrisée",
+  "fiche": "consignation",
+  "type": "REX réel",
+  "titre": "Il retourne dans la cuve sans reconsigner",
+  "texte": "En Normandie, un salarié nettoie l'intérieur d'un malaxeur à béton. La machine est déconsignée un moment pour servir un client. Le salarié y retourne sans refaire la consignation. Un client lance la production avec son QR code et la machine redémarre. Le salarié est tué. Les sécurités avaient été neutralisées, ce que l'employeur tolérait.",
+  "retenir": "Toute interruption annule la consignation : on la refait entièrement avant de reprendre.",
+  "source": "DREETS Normandie, juin 2026",
+  "url": "https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/flash_actu_normandie_inter_mach_non_securisees_062026.pdf"
+ }
+]

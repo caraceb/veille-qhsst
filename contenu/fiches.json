@@ -1,0 +1,455 @@
+[
+ {
+  "id": "document-unique",
+  "domaine": "securite",
+  "mois": [
+   1
+  ],
+  "titre": "Tenir à jour le document unique",
+  "resume": "Le document unique (DUERP) recense les risques de l'entreprise et les actions prévues pour les réduire. Il ne sert que s'il suit le travail réel.",
+  "pratiques": [
+   "Découper l'activité en unités de travail et y décrire les tâches telles qu'elles sont faites, avec les personnes qui les font.",
+   "Pour chaque risque, chercher d'abord à le supprimer, puis à le combattre à la source, avant de penser aux équipements individuels.",
+   "Relier chaque risque important à une action, un responsable et une date.",
+   "Le rouvrir après chaque accident, chaque nouvelle machine et chaque changement d'organisation.",
+   "Archiver chaque version datée, sans écraser la précédente."
+  ],
+  "texte": [
+   "Mise à jour au moins une fois par an dans les entreprises d'au moins 11 salariés.",
+   "Mise à jour lors de tout aménagement important modifiant la santé, la sécurité ou les conditions de travail, et quand une information utile à l'évaluation d'un risque parvient à l'employeur.",
+   "Conservation du document et de ses versions antérieures pendant 40 ans."
+  ],
+  "refs": [
+   [
+    "INRS, Document unique d'évaluation des risques",
+    "https://www.inrs.fr/demarche/document-unique"
+   ],
+   [
+    "INRS, Principes généraux de prévention (article L. 4121-2)",
+    "https://www.inrs.fr/demarche/principes-generaux/ce-qu-il-faut-retenir.html"
+   ]
+  ]
+ },
+ {
+  "id": "chutes-de-hauteur",
+  "domaine": "securite",
+  "mois": [
+   4
+  ],
+  "titre": "Prévenir les chutes de hauteur",
+  "resume": "La meilleure protection est celle qui évite de monter. À défaut, la protection collective passe avant le harnais.",
+  "pratiques": [
+   "Se demander si la tâche peut être faite depuis le sol ou préparée au sol.",
+   "Prévoir les accès et les garde-corps dès la conception du bâtiment ou de la machine.",
+   "Préférer les installations permanentes, puis les équipements temporaires comme l'échafaudage ou la plate-forme élévatrice.",
+   "Remplacer l'escabeau par une plate-forme individuelle roulante pour travailler en hauteur.",
+   "Réserver le harnais aux cas où la protection collective est techniquement impossible, avec des points d'ancrage prévus et des personnes entraînées."
+  ],
+  "texte": [
+   "Les échelles, escabeaux et marchepieds ne doivent pas servir de poste de travail (article R. 4323-63).",
+   "Deux exceptions : l'impossibilité technique d'installer une protection collective, ou un risque évalué comme faible pour des travaux courts et non répétitifs."
+  ],
+  "refs": [
+   [
+    "INRS, Prévention des chutes de hauteur",
+    "https://www.inrs.fr/risques/chutes-hauteur/prevention-chutes-hauteur.html"
+   ],
+   [
+    "INRS, Équipements d'accès en hauteur",
+    "https://www.inrs.fr/risques/chutes-hauteur/equipements-acces-hauteur.html"
+   ],
+   [
+    "Code du travail, article R. 4323-63",
+    "https://code.travail.gouv.fr/code-du-travail/r4323-63"
+   ]
+  ]
+ },
+ {
+  "id": "risque-chimique",
+  "domaine": "securite",
+  "mois": [
+   5
+  ],
+  "titre": "Maîtriser le risque chimique",
+  "resume": "Supprimer ou remplacer le produit dangereux vient en premier. Quand c'est impossible, on capte les polluants au plus près de leur émission.",
+  "pratiques": [
+   "Vérifier si le produit peut être supprimé ou remplacé par un produit moins dangereux.",
+   "Travailler en système clos ou mécaniser l'opération quand le procédé le permet.",
+   "Capter les polluants à la source et prévoir une entrée d'air de compensation.",
+   "Rejeter l'air extrait loin des prises d'air neuf.",
+   "Acheter en quantités adaptées et éliminer les stocks qui ne servent plus.",
+   "Contrôler régulièrement que les captages fonctionnent."
+  ],
+  "texte": [
+   "Les mesures collectives passent avant la protection individuelle.",
+   "Si une valeur limite d'exposition professionnelle est dépassée, l'employeur doit prendre des mesures correctives."
+  ],
+  "refs": [
+   [
+    "INRS, Risques chimiques : protection collective",
+    "https://www.inrs.fr/risques/chimiques/protection-collective.html"
+   ]
+  ]
+ },
+ {
+  "id": "analyser-un-accident",
+  "domaine": "securite",
+  "mois": [
+   8
+  ],
+  "titre": "Analyser un accident du travail",
+  "resume": "L'analyse cherche des causes, pas des coupables. Elle commence tôt, à plusieurs, et finit par des actions suivies.",
+  "ordre": true,
+  "pratiques": [
+   "Réunir un groupe avec l'employeur ou son représentant et un représentant du personnel.",
+   "Recueillir les faits au plus tôt : organisation, victime, tâche, milieu, équipements.",
+   "Reconstituer le déroulé, puis remonter des causes directes aux causes profondes. L'arbre des causes et les 5 pourquoi aident à le faire.",
+   "Fixer pour chaque action un responsable, un délai et un coût prévisionnel.",
+   "Informer la victime et son équipe des conclusions.",
+   "Vérifier que les actions sont en place et qu'elles ont l'effet attendu, puis mettre à jour le document unique."
+  ],
+  "texte": [
+   "Déclaration de l'accident à la CPAM ou à la MSA dans les 48 heures, sans compter le dimanche et les jours fériés.",
+   "En cas de décès, information de l'inspection du travail dans un délai maximal de 12 heures après le décès."
+  ],
+  "refs": [
+   [
+    "INRS, Analyse des accidents du travail",
+    "https://www.inrs.fr/demarche/analyse-accidents-travail/ce-qu-il-faut-retenir.html"
+   ],
+   [
+    "Service Public, Obligations de l'employeur en cas d'accident",
+    "https://entreprendre.service-public.gouv.fr/vosdroits/F39640"
+   ]
+  ]
+ },
+ {
+  "id": "tms",
+  "domaine": "sante-au-travail",
+  "mois": [
+   2
+  ],
+  "titre": "Réduire les troubles musculosquelettiques",
+  "resume": "Les TMS représentent plus de 80 % des maladies professionnelles reconnues en France, selon l'INRS. Former aux gestes ne suffit pas : il faut transformer la situation de travail.",
+  "pratiques": [
+   "Observer le travail réel : efforts, postures contraignantes, gestes répétitifs.",
+   "Regarder aussi les cadences, les horaires et la marge de manœuvre laissée à chacun.",
+   "Tenir compte des vibrations, du froid et du bruit.",
+   "Agir sur l'organisation, l'aménagement du poste et le choix des outils, puis sur la formation.",
+   "Associer les salariés du poste aux essais de matériel avant l'achat."
+  ],
+  "texte": [
+   "L'INRS propose une démarche en quatre étapes : s'engager, faire l'état des lieux, analyser en profondeur, transformer les situations de travail."
+  ],
+  "refs": [
+   [
+    "INRS, Troubles musculosquelettiques : ce qu'il faut retenir",
+    "https://www.inrs.fr/risques/tms-troubles-musculosquelettiques/ce-qu-il-faut-retenir.html"
+   ]
+  ]
+ },
+ {
+  "id": "risques-psychosociaux",
+  "domaine": "sante-au-travail",
+  "mois": [
+   3
+  ],
+  "titre": "Prévenir les risques psychosociaux",
+  "resume": "Stress, violences internes et violences externes se traitent comme les autres risques : en agissant sur le travail et son organisation.",
+  "pratiques": [
+   "Repérer les situations de surcharge, de tâches mal réparties et de conflit.",
+   "Donner la priorité aux mesures collectives, prises le plus en amont possible.",
+   "Prévoir une conduite à tenir face aux insultes, menaces et agressions du public.",
+   "Offrir un moyen de signaler une situation sans passer par son responsable direct.",
+   "Ne pas confondre une action de bien-être avec la prévention : la première ne remplace pas la seconde."
+  ],
+  "texte": [
+   "L'employeur doit évaluer les risques psychosociaux, planifier des mesures adaptées et donner la priorité aux mesures collectives.",
+   "Ils ont leur place dans le document unique."
+  ],
+  "refs": [
+   [
+    "INRS, Risques psychosociaux : ce qu'il faut retenir",
+    "https://www.inrs.fr/accueil/risques/psychosociaux/ce-qu-il-faut-retenir.html"
+   ]
+  ]
+ },
+ {
+  "id": "fortes-chaleurs",
+  "domaine": "sante-au-travail",
+  "mois": [
+   6,
+   7
+  ],
+  "titre": "Travailler par fortes chaleurs",
+  "resume": "Depuis le 1er juillet 2025, la vigilance canicule de Météo-France sert de repère pour déclencher les mesures de prévention au travail.",
+  "pratiques": [
+   "Préparer le plan au printemps, avant le premier épisode.",
+   "Décaler les horaires et suspendre les tâches pénibles aux heures les plus chaudes.",
+   "Ombrager, ventiler ou rafraîchir les postes.",
+   "Garder de l'eau potable fraîche près de chaque poste, y compris en extérieur.",
+   "Apprendre à tous à reconnaître un coup de chaleur et à donner l'alerte, surtout pour les travailleurs isolés.",
+   "Porter une attention particulière aux personnes vulnérables, dont les femmes enceintes."
+  ],
+  "texte": [
+   "Décret n° 2025-482 du 27 mai 2025, en vigueur depuis le 1er juillet 2025.",
+   "Un épisode de chaleur intense se définit par les niveaux de vigilance jaune, orange et rouge de Météo-France.",
+   "Sans eau courante, l'employeur garantit au moins 3 litres d'eau par personne et par jour.",
+   "Le décret ne fixe pas de température maximale de travail."
+  ],
+  "refs": [
+   [
+    "Ministère de l'Agriculture, Protection contre les risques liés à la chaleur",
+    "https://agriculture.gouv.fr/renforcement-de-la-protection-des-travailleurs-contre-les-risques-lies-a-la-chaleur"
+   ],
+   [
+    "DREETS Nouvelle-Aquitaine, Décret chaleur (PDF)",
+    "https://nouvelle-aquitaine.dreets.gouv.fr/sites/nouvelle-aquitaine.dreets.gouv.fr/IMG/pdf/article_decret_chaleur.pdf"
+   ],
+   [
+    "Conseil d'État, Éclairage sur le décret n° 2025-482",
+    "https://conseil-etat.fr/site/avis-consultatifs/analyses-des-sections-consultatives/eclairage-decret-n-2025-482-du-27-mai-2025-proteger-la-sante-des-travailleurs-lors-des-episodes-de-canicule-des-mesures-renforcees-en-droit"
+   ]
+  ]
+ },
+ {
+  "id": "hygiene-individuelle",
+  "domaine": "hygiene",
+  "mois": [
+   11
+  ],
+  "titre": "Installer les bons gestes d'hygiène",
+  "resume": "Mains, tenues et locaux propres limitent les contaminations. Ces gestes complètent les mesures techniques, sans les remplacer.",
+  "pratiques": [
+   "Se laver les mains au savon avant chaque pause, même après avoir porté des gants.",
+   "Ne jamais nettoyer la peau avec un solvant.",
+   "Ne pas manger, boire ni fumer au poste, et n'y stocker ni aliments ni médicaments.",
+   "Ranger les tenues de travail à part des vêtements de ville et les laisser dans l'établissement.",
+   "Nettoyer à l'humide ou avec un aspirateur à filtre adapté, plutôt que balayer à sec ou souffler."
+  ],
+  "texte": [
+   "L'employeur met à disposition des installations sanitaires propres et informe les salariés des règles d'hygiène.",
+   "Il fournit gratuitement des vêtements de travail adaptés et assure leur nettoyage et leur remplacement, lorsque les salariés sont exposés à des produits chimiques."
+  ],
+  "refs": [
+   [
+    "INRS, Risques chimiques : mesures d'hygiène",
+    "https://www.inrs.fr/risques/chimiques/mesures-hygiene.html"
+   ],
+   [
+    "INRS, Mesures d'hygiène et lavage des mains",
+    "https://www.inrs.fr/actualites/mesures-hygiene-lavage-mains"
+   ]
+  ]
+ },
+ {
+  "id": "risque-biologique",
+  "domaine": "hygiene",
+  "mois": [
+   10
+  ],
+  "titre": "Rompre la chaîne de contamination",
+  "resume": "Virus, bactéries et moisissures passent d'une source à une personne. Plus on coupe tôt ce trajet, mieux on protège.",
+  "pratiques": [
+   "Agir sur la source : nettoyer régulièrement, ventiler pour limiter l'humidité, entretenir les tours de refroidissement.",
+   "Lutter contre les insectes et les rongeurs.",
+   "Remplacer le jet à haute pression par une aspiration ou un nettoyage humide.",
+   "Séparer les zones propres des zones contaminées.",
+   "Couvrir les plaies et se changer avant de quitter le travail.",
+   "Compléter par des équipements individuels adaptés, avec une formation à leur usage."
+  ],
+  "texte": [
+   "La vaccination complète les autres mesures et ne les remplace pas. Elle suppose l'accord du salarié et l'avis du médecin du travail."
+  ],
+  "refs": [
+   [
+    "INRS, Risques biologiques : prévention",
+    "https://www.inrs.fr/risques/biologiques/prevention.html"
+   ]
+  ]
+ },
+ {
+  "id": "traiter-une-non-conformite",
+  "domaine": "qualite",
+  "mois": [
+   12
+  ],
+  "titre": "Traiter une non-conformité",
+  "resume": "Corriger l'effet est urgent, supprimer la cause est durable. Les deux actions sont différentes et se vérifient différemment.",
+  "ordre": true,
+  "pratiques": [
+   "Corriger vite l'effet, par exemple en triant le lot concerné.",
+   "Constater que l'effet a disparu.",
+   "Rechercher les causes avec les personnes du terrain.",
+   "Engager l'action qui supprime la cause : réglage du procédé, formation, consigne.",
+   "Revenir plus tard vérifier que la non-conformité n'est pas réapparue."
+  ],
+  "texte": [
+   "L'AFNOR distingue la correction, qui supprime l'effet, et l'action corrective, qui supprime la cause.",
+   "Une même action corrective peut traiter plusieurs non-conformités."
+  ],
+  "refs": [
+   [
+    "AFNOR, Fiche pratique QE, mars 2017 (PDF)",
+    "https://fichespratiques.afnor.org/wp-content/uploads/2017/09/0045_FP-QE_03.2017.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "iso-9001-2026",
+  "domaine": "qualite",
+  "mois": [
+   9
+  ],
+  "titre": "Préparer le passage à ISO 9001:2026",
+  "resume": "La nouvelle version est datée de septembre 2026. Les organismes certifiés disposent de trois ans pour passer leur audit de transition.",
+  "pratiques": [
+   "Comparer le système actuel aux nouveaux points : culture qualité, éthique, conduite du changement, résilience.",
+   "Traiter séparément les risques et les opportunités.",
+   "Vérifier que le changement climatique est pris en compte dans l'analyse du contexte.",
+   "Organiser la conservation et le partage des connaissances.",
+   "Caler l'audit de transition sur un audit de suivi ou de renouvellement déjà prévu."
+  ],
+  "texte": [
+   "Selon l'AFNOR, les audits de suivi et de renouvellement peuvent encore s'appuyer sur la version 2015 jusqu'au second semestre 2029 pour ISO 9001 et jusqu'à fin 2028 pour ISO 14001.",
+   "ISO 14001 a aussi été révisée, en avril 2026."
+  ],
+  "refs": [
+   [
+    "AFNOR, ISO 9001 et ISO 14001 : le point sur la nouvelle version (en anglais)",
+    "https://www.afnor.org/en/decryptions/environmental-protection/iso-9001-and-iso-14001-an-overview-of-the-latest-version/"
+   ]
+  ]
+ },
+ {
+  "id": "circulation-pietonne",
+  "domaine": "securite",
+  "mois": [],
+  "titre": "Séparer les piétons et les engins",
+  "resume": "On éloigne d'abord les piétons des zones d'engins, puis on sépare les flux, de préférence par des barrières plutôt que par un simple marquage.",
+  "pratiques": [
+   "Écarter les piétons des zones où ils n'ont rien à faire.",
+   "Séparer les voies des piétons et des engins, de préférence par des barrières physiques.",
+   "Éviter les croisements et les passages dans les zones de stockage et de travail.",
+   "Limiter la vitesse, éclairer sans éblouir et poser des miroirs aux endroits masqués.",
+   "Faire connaître le plan de circulation à tous, y compris aux intérimaires, chauffeurs et entreprises extérieures.",
+   "Vérifier sur le terrain que le plan correspond encore à l'activité."
+  ],
+  "texte": [
+   "Les piétons et les véhicules doivent pouvoir circuler de manière sûre (article R. 4224-3 du Code du travail).",
+   "Les intérimaires affectés à un poste à risque reçoivent une formation renforcée à la sécurité (article L. 4142-2)."
+  ],
+  "refs": [
+   [
+    "INRS, Organiser la prévention des collisions entre engins et piétons (ED 6457)",
+    "https://www.inrs.fr/dam/jcr:57f4a102-c686-4c0b-92c6-57365d799468/ed6457.pdf"
+   ],
+   [
+    "DREETS Centre-Val de Loire, Prévention des accidents engin-piéton",
+    "https://centre-val-de-loire.dreets.gouv.fr/sites/centre-val-de-loire.dreets.gouv.fr/IMG/pdf/fiche_16_prevention_des_accidents_du_travail_engin_pieton.pdf"
+   ],
+   [
+    "Direction générale du travail, Heurt d'un piéton dans un entrepôt",
+    "https://dicom-portail-travail2.cegedim.cloud/IMG/pdf/prevention_des_accidents_engins-pietons_-_le_cas_d_un_heurt_de_pieton_par_une_machine_mobile_dans_un_entrepot.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "manutention-mecanisee",
+  "domaine": "securite",
+  "mois": [],
+  "titre": "Conduire un chariot en sécurité",
+  "resume": "Fourches hautes, vitesse et virage serré peuvent renverser un chariot. Le conducteur doit être formé, autorisé et attaché.",
+  "pratiques": [
+   "Boucler la ceinture dès que l'on circule. Sur un chariot à cabine fermée, garder les portes fermées.",
+   "Vérifier la charge admise sur la plaque du chariot avant de lever.",
+   "Rouler avec les fourches à environ 15 cm du sol, en charge comme à vide.",
+   "Prendre les virages lentement et éviter les trous et les bosses.",
+   "En pente, garder la charge vers le haut : marche avant en montée, marche arrière en descente.",
+   "Ralentir aux intersections et en bout d'allée."
+  ],
+  "texte": [
+   "Le conducteur doit avoir une autorisation de conduite (article R. 4323-56). Elle suppose une formation, une aptitude médicale, un contrôle des connaissances et du savoir-faire, et la connaissance des lieux.",
+   "Le CACES aide à remplir ces conditions, mais ne remplace pas l'autorisation de conduite.",
+   "Pour un intérimaire, c'est l'entreprise utilisatrice qui délivre l'autorisation."
+  ],
+  "refs": [
+   [
+    "INRS, Conduite des chariots en sécurité (ED 979)",
+    "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-979.pdf"
+   ],
+   [
+    "INRS, CACES et autorisation de conduite",
+    "https://www.inrs.fr/accueil/demarche/caces-certificat-aptitude-conduite-securite/autorisation-conduite.html"
+   ],
+   [
+    "Direction générale du travail, Heurt d'un piéton dans un entrepôt",
+    "https://dicom-portail-travail2.cegedim.cloud/IMG/pdf/prevention_des_accidents_engins-pietons_-_le_cas_d_un_heurt_de_pieton_par_une_machine_mobile_dans_un_entrepot.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "port-des-epi",
+  "domaine": "securite",
+  "mois": [],
+  "titre": "Faire porter les bons EPI",
+  "resume": "Un équipement gênant finit relevé, desserré ou oublié. Le port se joue dès le choix, avec ceux qui le porteront.",
+  "pratiques": [
+   "Vérifier d'abord qu'une protection collective n'est pas possible.",
+   "Choisir selon le risque, la personne et la tâche, puis faire essayer avant d'acheter.",
+   "Expliquer contre quoi l'équipement protège et comment l'ajuster.",
+   "Contrôler l'équipement avant chaque usage et jeter celui qui est abîmé.",
+   "Donner l'exemple : encadrement et visiteurs portent les EPI exigés dans la zone.",
+   "Quand un EPI n'est pas porté, chercher pourquoi avant de rappeler la consigne."
+  ],
+  "texte": [
+   "Les EPI sont fournis gratuitement par l'employeur et réservés à un usage personnel. S'ils sont partagés, ils sont nettoyés entre deux utilisateurs.",
+   "L'employeur rédige une consigne d'utilisation, informe et forme les salariés.",
+   "Pour les intérimaires, l'entreprise utilisatrice fournit les EPI, sauf certains équipements personnalisés."
+  ],
+  "refs": [
+   [
+    "INRS, Protection individuelle : ce qu'il faut retenir",
+    "https://www.inrs.fr/demarche/protection-individuelle/ce-qu-il-faut-retenir.html"
+   ],
+   [
+    "Base ARIA, accident n° 53362",
+    "https://aria.developpement-durable.gouv.fr/?p=192675"
+   ]
+  ]
+ },
+ {
+  "id": "consignation",
+  "domaine": "securite",
+  "mois": [],
+  "titre": "Maîtriser la consignation",
+  "resume": "Une machine arrêtée n'est pas une machine sûre. La consignation coupe les énergies, empêche leur retour et le vérifie.",
+  "ordre": true,
+  "pratiques": [
+   "Séparer l'équipement de toutes ses énergies : électrique, mécanique, pneumatique, hydraulique.",
+   "Condamner chaque organe de coupure, par exemple avec un cadenas, et le signaler.",
+   "Dissiper les énergies accumulées, comme une pression ou un ressort tendu.",
+   "Vérifier l'absence d'énergie et identifier l'équipement avant d'intervenir.",
+   "À la fin, faire déconsigner par le chargé de consignation, une fois tout le monde écarté."
+  ],
+  "texte": [
+   "L'ordre des étapes peut changer selon l'énergie et l'analyse des risques. En électricité, on ajoute la vérification d'absence de tension, puis la mise à la terre et en court-circuit.",
+   "Le chargé de consignation est désigné par l'employeur. Lui seul peut déclarer l'équipement déconsigné.",
+   "Selon la DREETS Normandie, environ 45 % des accidents sur machine étudiés surviennent pendant le nettoyage, le déblocage, la maintenance ou les réglages."
+  ],
+  "refs": [
+   [
+    "INRS, Consignations et déconsignations (ED 6109)",
+    "https://www.inrs.fr/media.html?refINRS=ED+6109"
+   ],
+   [
+    "DREETS Normandie, Interventions sur machines non sécurisées, juin 2026 (PDF)",
+    "https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/flash_actu_normandie_inter_mach_non_securisees_062026.pdf"
+   ],
+   [
+    "DREETS Centre-Val de Loire, Accident en maintenance (PDF)",
+    "https://centre-val-de-loire.dreets.gouv.fr/sites/centre-val-de-loire.dreets.gouv.fr/IMG/pdf/fiche_at_-_maintenance_cas_2.pdf"
+   ]
+  ]
+ }
+]
