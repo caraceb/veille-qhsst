@@ -22,12 +22,12 @@
  {
   "ancrage": "Manutention mécanisée",
   "fiche": "manutention-mecanisee",
-  "type": "Règle de base",
-  "titre": "Boucler la ceinture dès que le chariot roule",
-  "texte": "Un accident mortel de chariot sur deux est lié à un renversement latéral, selon l'INRS. Le cariste est le plus souvent éjecté, puis écrasé par la structure censée le protéger. Rester maintenu sur le siège évite l'éjection.",
-  "retenir": "Ceinture bouclée, fourches à environ 15 cm du sol, virages pris lentement.",
-  "source": "INRS, ED 979",
-  "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-979.pdf"
+  "type": "REX réel",
+  "titre": "Il descend, le chariot repart",
+  "texte": "Dans une pépinière, un salarié déplace des charges avec un chariot élévateur dans une zone de stockage. Il aurait quitté son siège en laissant le moteur tourner, sans serrer le frein de stationnement. Le chariot s'est mis en mouvement et l'a écrasé. Le salarié est mort.",
+  "retenir": "Avant de descendre, même pour un instant : serrer le frein de stationnement et couper le moteur.",
+  "source": "DREETS Bretagne, prévention des risques liés aux engins mobiles",
+  "url": "https://bretagne.dreets.gouv.fr/sites/bretagne.dreets.gouv.fr/IMG/pdf/fiche_prevention_engins_mobiles.pdf"
  },
  {
   "ancrage": "Port des EPI",
