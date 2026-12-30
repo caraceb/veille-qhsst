@@ -106,7 +106,7 @@ page("a-propos.html","À propos","Le projet et les mentions légales.", f'''<div
 <p class="intro" style="margin-top:1rem">Ce site rassemble des bonnes pratiques et des sources utiles aux personnes qui s'occupent de qualité, d'hygiène, de sécurité et de santé au travail en France.</p>
 <h2>Comment les fiches sont faites</h2><p>Chaque fiche part de pages publiées par des organismes de référence, comme l'INRS, l'AFNOR ou les services de l'État. Les liens et la date de consultation figurent en bas de page. Les textes changent : vérifiez toujours la version en vigueur avant d'agir.</p>
 <h2 id="mentions">Mentions légales</h2><p>Éditeur et directeur de la publication : {ou(S["editeur"])}</p><p>Contact : {ou(S["contact"])}</p>
-<p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. <a href="https://support.github.com/">support.github.com</a></p>
+<p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis, téléphone +1 415 735 4488. <a href="https://support.github.com/">support.github.com</a></p>
 <h2>Données personnelles</h2><p>Ce site ne dépose pas de cookie et n'utilise pas d'outil de mesure d'audience. L'hébergeur enregistre l'adresse IP des visiteurs pour des raisons de sécurité.</p>
 <h2>Crédits</h2><p>Police Overpass, sous licence libre SIL OFL.</p></div>''')
 (P/".nojekyll").touch()
