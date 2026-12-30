@@ -358,38 +358,43 @@
   "id": "manutention-mecanisee",
   "domaine": "securite",
   "mois": [],
-  "titre": "Conduire un chariot en sécurité",
-  "resume": "Fourches hautes, vitesse et virage serré peuvent renverser un chariot. Le conducteur doit être formé, autorisé et attaché.",
+  "titre": "Lever une charge au palan",
+  "resume": "La charge peut basculer, se balancer ou se décrocher. On vérifie le matériel, on teste la tension et on se tient à distance.",
   "pratiques": [
-   "Boucler la ceinture dès que l'on circule. Sur un chariot à cabine fermée, garder les portes fermées.",
-   "Vérifier la charge admise sur la plaque du chariot avant de lever.",
-   "Rouler avec les fourches à environ 15 cm du sol, en charge comme à vide.",
-   "Prendre les virages lentement et éviter les trous et les bosses.",
-   "En pente, garder la charge vers le haut : marche avant en montée, marche arrière en descente.",
-   "Ralentir aux intersections et en bout d'allée.",
-   "Avant de descendre, serrer le frein de stationnement et couper le moteur, même pour un arrêt bref."
+   "Vérifier avant usage le crochet, son linguet, la chaîne ou le câble, et les élingues. Écarter tout matériel abîmé.",
+   "Connaître le poids de la charge et ne pas dépasser la limite indiquée sur le palan.",
+   "Placer le palan à la verticale de la charge. Ne pas tirer en oblique.",
+   "Tendre d'abord l'élingue sans soulever. Si la charge penche, la reposer et revoir l'élingage.",
+   "Dégager le parcours, ne laisser personne sous la charge et ne jamais se placer entre elle et un obstacle fixe.",
+   "Garder l'arrêt d'urgence à portée de main et arrêter au moindre accrochage.",
+   "Poser la charge sur un sol solide, calée si besoin, et dégager les élingues à la main."
   ],
   "texte": [
-   "Le conducteur doit avoir une autorisation de conduite (article R. 4323-56). Elle suppose une formation, une aptitude médicale, un contrôle des connaissances et du savoir-faire, et la connaissance des lieux.",
-   "Le CACES aide à remplir ces conditions, mais ne remplace pas l'autorisation de conduite.",
-   "Pour un intérimaire, c'est l'entreprise utilisatrice qui délivre l'autorisation."
+   "Il est interdit de transporter des charges au-dessus des personnes. Si les travaux l'exigent, un mode opératoire doit être défini et appliqué (article R. 4323-36 du Code du travail).",
+   "Vérification périodique : tous les 12 mois pour un palan motorisé à poste fixe et pour un appareil à bras installé à demeure, tous les 6 mois pour un palan manuel que l'on déplace.",
+   "Élingues et autres accessoires de levage : vérification tous les ans.",
+   "L'étiquette de contrôle donne la date de la dernière vérification. Elle ne prouve pas que l'appareil est en bon état."
   ],
   "refs": [
    [
-    "INRS, Conduite des chariots en sécurité (ED 979)",
-    "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-979.pdf"
+    "INRS, Mémento de l'élingueur (ED 6178)",
+    "https://www.inrs.fr/media.html?refINRS=ED%206178"
    ],
    [
-    "INRS, CACES et autorisation de conduite",
-    "https://www.inrs.fr/accueil/demarche/caces-certificat-aptitude-conduite-securite/autorisation-conduite.html"
+    "INRS, Vérifications des appareils et accessoires de levage (ED 6339)",
+    "https://www.inrs.fr/dam/jcr:ff7ae54e-8a1b-4d1d-b5f8-9818eaff4cdb/ed6339.pdf"
    ],
    [
-    "DREETS Bretagne, Engins mobiles : trois accidents et les mesures à prendre (PDF)",
-    "https://bretagne.dreets.gouv.fr/sites/bretagne.dreets.gouv.fr/IMG/pdf/fiche_prevention_engins_mobiles.pdf"
+    "Code du travail, article R. 4323-36",
+    "https://code.travail.gouv.fr/code-du-travail/r4323-36"
    ],
    [
-    "Direction générale du travail, Heurt d'un piéton dans un entrepôt",
-    "https://dicom-portail-travail2.cegedim.cloud/IMG/pdf/prevention_des_accidents_engins-pietons_-_le_cas_d_un_heurt_de_pieton_par_une_machine_mobile_dans_un_entrepot.pdf"
+    "CCHST (Canada), Palans",
+    "https://www.cchst.ca/oshanswers/safety_haz/materials_handling/hoists.pdf"
+   ],
+   [
+    "Inforisque, Sous la cloche",
+    "https://inforisque.fr/actualites/detail/33043-sous-la-cloche-balancetonrisque/"
    ]
   ]
  },
