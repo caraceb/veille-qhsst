@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2027-01-01",
  "sources": [
   {
    "nom": "INRS – Actualités",
@@ -245,6 +245,29 @@
    ],
    "type": "presse",
    "description": "Dossiers de prévention sur les équipements, les risques et la réglementation."
+  },
+  {
+   "nom": "Cofrac – Actualités et événements",
+   "url": "https://www.cofrac.fr/actualites/actualites-et-evenements",
+   "flux": null,
+   "organisme": "Cofrac",
+   "domaines": [
+    "qualite"
+   ],
+   "type": "officiel",
+   "description": "Accréditation des laboratoires, organismes de certification et d'inspection en France."
+  },
+  {
+   "nom": "Ministère de l'Agriculture – Guides de bonnes pratiques d'hygiène",
+   "url": "https://agriculture.gouv.fr/guides-de-bonnes-pratiques-dhygiene-gbph",
+   "flux": null,
+   "organisme": "Ministère de l'Agriculture",
+   "domaines": [
+    "hygiene",
+    "qualite"
+   ],
+   "type": "officiel",
+   "description": "Guides d'hygiène alimentaire validés par secteur, fondés sur les principes HACCP."
   }
  ]
 }
